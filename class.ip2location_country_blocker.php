@@ -100,8 +100,6 @@ if (!class_exists('Ip2LocationCountryBlocker', false)) {
 		 */
 		public static function getClientIp($use_xff = false)
 		{
-            return '8.8.8.8';
-
 			if ($use_xff && isset($_SERVER['HTTP_X_FORWARDED_FOR'])) {
 				foreach (explode(',', $_SERVER['HTTP_X_FORWARDED_FOR']) as $ip) {
 					$ip = trim($ip);

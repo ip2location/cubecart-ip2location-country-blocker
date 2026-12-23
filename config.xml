@@ -7,7 +7,7 @@
 	<name><![CDATA[IP2Location Country Blocker]]></name>
 	<description><![CDATA[Block store visitors from selected countries using the IP2Location geolocation library. For each blocked visitor you can serve the default 403 error page, a custom page, or redirect them to a custom URL.]]></description>
 	<availability>*</availability>
-	<version>1.2.1</version>
+	<version>1.2.2</version>
 	<minVersion>6.0.0</minVersion>
 	<maxVersion>6.*.*</maxVersion>
 	<creator><![CDATA[IP2Location Country Blocker]]></creator>
